@@ -1,0 +1,4 @@
+customerID,Gender,SeniorCitizen,Partner,Dependents,Tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+A1,Male,0,Yes,No,12,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,50.0,600.0,No
+B2,Female,1,No,No,24,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),90.0,2160.0,Yes
+C3,Male,0,Yes,Yes,36,No,No phone service,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Mailed check,40.0,1440.0,No

@@ -1,0 +1,46 @@
+Feature,Importance
+Is_Month_To_Month,0.2864391
+InternetService_Fiber optic,0.067741364
+PaperlessBilling_Yes,0.04514634
+InternetService_No,0.041045573
+Contract_Two year,0.03926898
+PaymentMethod_Electronic check,0.038473673
+Contract_One year,0.03364507
+Risk_Flag,0.0336175
+Has_Internet,0.027035756
+StreamingMovies_Yes,0.025880001
+OnlineSecurity_No internet service,0.024149967
+Family_Size,0.020415543
+OnlineBackup_No internet service,0.020164616
+StreamingTV_Yes,0.019317785
+MultipleLines_Yes,0.017570619
+Total_Services,0.017284775
+PaymentMethod_Mailed check,0.017054409
+MultipleLines_No phone service,0.016723959
+Monthly_to_Total_Ratio,0.016404208
+Has_Phone,0.014253482
+Tenure_Years,0.013837191
+tenure,0.01276455
+gender_Male,0.011096994
+DeviceProtection_Yes,0.010531778
+PhoneService_Yes,0.010281764
+Is_Auto_Payment,0.010151171
+Dependents_Yes,0.009574437
+High_Spender,0.009167343
+Tech_Savvy,0.00893252
+MonthlyCharges,0.008272476
+PaymentMethod_Credit card (automatic),0.008209738
+OnlineBackup_Yes,0.007943986
+Partner_Yes,0.0077791177
+TotalCharges,0.007708925
+Avg_Monthly_Charge,0.0076272767
+Streaming_Only,0.0067834225
+Services_Per_Year,0.006657825
+OnlineSecurity_Yes,0.006491307
+TechSupport_Yes,0.0057522785
+SeniorCitizen,0.005280118
+Senior_With_Dependents,0.0035230482
+StreamingTV_No internet service,0.0
+TechSupport_No internet service,0.0
+DeviceProtection_No internet service,0.0
+StreamingMovies_No internet service,0.0
